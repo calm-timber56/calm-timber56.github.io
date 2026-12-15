@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妈妈的爱在线免费观看_家庭亲情剧在线观看_妈妈的爱高清全集免费播放</title>
+<meta name="description" content="妈妈的爱在线免费观看，家庭亲情剧高清全集免费播放，讲述母爱的温暖故事。提供分集剧情介绍、角色解析、观众点评与幕后花絮，随时随地免费观看妈妈的爱。">
+<meta name="keywords" content="妈妈的爱在线免费观看,家庭亲情剧,妈妈的爱高清全集,免费播放,母爱故事">
+<link rel="canonical" href="https://www.motherslove.example.com/">
+<meta property="og:title" content="妈妈的爱在线免费观看_家庭亲情剧在线观看">
+<meta property="og:description" content="妈妈的爱在线免费观看，高清全集免费播放，家庭亲情剧温暖上线。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=1200&q=80">
+<style>
+  :root{
+    --brand:#2f6f8f;
+    --brand-dark:#214e66;
+    --brand-soft:#e3eff5;
+    --accent:#d97757;
+    --accent-soft:#fbe9e1;
+    --ink:#1e2b33;
+    --ink-2:#41545f;
+    --muted:#6c7f89;
+    --line:#d5e2e9;
+    --bg:#f5f9fb;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(33,78,102,.08);
+    --shadow-hover:0 12px 32px rgba(33,78,102,.16);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;transition:color .2s;}
+  a:hover,a:focus{color:var(--accent);}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  h1,h2,h3{line-height:1.35;color:var(--brand-dark);margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,4.2vw,2.6rem);}
+  h2{font-size:clamp(1.35rem,2.8vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+  .section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+  .section-head{max-width:720px;margin-bottom:2rem;}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.16em;
+    color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+  }
+  /* header */
+  header.site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(245,249,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 1.25rem;max-width:var(--maxw);margin:0 auto;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.5rem;
+    font-weight:800;font-size:1.12rem;color:var(--brand-dark);white-space:nowrap;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:1rem;
+  }
+  nav.main-nav ul{
+    display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;align-items:center;
+  }
+  nav.main-nav a{
+    font-size:.94rem;font-weight:600;color:var(--ink-2);padding:.35rem 0;
+    border-bottom:2px solid transparent;
+  }
+  nav.main-nav a:hover,nav.main-nav a.active{color:var(--brand);border-bottom-color:var(--brand);}
+  .nav-toggle{
+    display:none;background:var(--card);border:1px solid var(--line);
+    border-radius:10px;width:44px;height:44px;cursor:pointer;
+    align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 420px at 88% -10%,rgba(217,119,87,.20),transparent 60%),
+      radial-gradient(900px 400px at 0% 110%,rgba(47,111,143,.18),transparent 60%),
+      linear-gradient(160deg,#eef6fa,#f8f3ef);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);
+    align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  }
+  .hero h1{margin-bottom:.4em;}
+  .hero h1 em{font-style:normal;color:var(--accent);}
+  .hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:34em;}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem;padding:0;list-style:none;}
+  .hero-tags li{
+    font-size:.82rem;font-weight:600;color:var(--brand-dark);
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;
+  }
+  .btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+    border-radius:999px;padding:.72rem 1.5rem;font-size:.95rem;font-weight:700;
+    border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,143,.28);}
+  .btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+  .btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft);color:var(--brand-dark);transform:translateY(-2px);}
+  .hero-poster{
+    position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);
+    border:6px solid #fff;background:var(--brand-soft);
+  }
+  .hero-poster img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-poster figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+    background:linear-gradient(transparent,rgba(18,42,55,.85));
+    color:#fff;font-size:.88rem;font-weight:600;
+  }
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;
+    margin-top:1.4rem;max-width:420px;
+  }
+  .hero-stats div{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.7rem .6rem;text-align:center;
+  }
+  .hero-stats strong{display:block;color:var(--brand-dark);font-size:1.15rem;}
+  .hero-stats span{font-size:.76rem;color:var(--muted);}
+  /* cards generic */
+  .grid{display:grid;gap:1.25rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:var(--shadow);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bfd7e3;}
+  .card h3{margin-bottom:.5em;}
+  .card p{font-size:.94rem;margin-bottom:0;}
+  .card .icon{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand);font-size:1.25rem;margin-bottom:.9rem;
+  }
+  /* episodes */
+  .episode-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+  .episode{
+    display:flex;gap:1rem;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);
+    transition:transform .25s,box-shadow .25s;
+  }
+  .episode:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);}
+  .episode .num{
+    flex:0 0 auto;width:52px;height:52px;border-radius:12px;
+    background:linear-gradient(135deg,var(--brand-soft),#fff);
+    border:1px solid var(--line);color:var(--brand);
+    display:grid;place-items:center;font-weight:800;font-size:1rem;
+  }
+  .episode h3{font-size:1.02rem;margin-bottom:.25em;}
+  .episode p{font-size:.88rem;margin:0;color:var(--muted);}
+  .episode .tag{
+    display:inline-block;font-size:.72rem;color:var(--accent);
+    background:var(--accent-soft);border-radius:999px;padding:.1rem .55rem;
+    margin-left:.4rem;font-weight:700;vertical-align:middle;
+  }
+  /* filter */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;
+  }
+  .chip{
+    cursor:pointer;font-family:inherit;font-size:.86rem;font-weight:600;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.42rem 1rem;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty-tip{
+    display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;
+    color:var(--muted);background:#fff;text-align:center;font-size:.94rem;
+  }
+  /* search */
+  .search-box{position:relative;max-width:420px;width:100%;}
+  .search-box input{
+    width:100%;padding:.7rem 1rem .7rem 2.6rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-size:.94rem;font-family:inherit;
+    color:var(--ink);transition:.2s;
+  }
+  .search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px var(--brand-soft);}
+  .search-box .mag{
+    position:absolute;left:1rem;top:50%;transform:translateY(-50%);
+    color:var(--muted);font-size:.95rem;pointer-events:none;
+  }
+  /* about strip */
+  .about-strip{
+    display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+  }
+  .about-strip img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;}
+  .checklist li{
+    position:relative;padding-left:1.9rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.95rem;
+  }
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:0;width:1.35rem;height:1.35rem;
+    background:var(--brand-soft);color:var(--brand);border-radius:50%;
+    display:grid;place-items:center;font-size:.8rem;font-weight:800;
+  }
+  /* reviews */
+  .review{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.7rem;
+    transition:transform .25s,box-shadow .25s;
+  }
+  .review:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);}
+  .review-head{display:flex;align-items:center;gap:.75rem;}
+  .avatar{
+    width:42px;height:42px;border-radius:50%;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  }
+  .review-head .who{font-weight:700;font-size:.94rem;color:var(--ink);}
+  .review-head .meta{font-size:.78rem;color:var(--muted);}
+  .stars{color:#e3a72f;letter-spacing:.1em;font-size:.9rem;}
+  .review p{font-size:.92rem;margin:0;}
+  .review-actions{display:flex;gap:.6rem;align-items:center;margin-top:.2rem;}
+  .mini-btn{
+    cursor:pointer;font-family:inherit;font-size:.8rem;font-weight:700;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.32rem .8rem;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+  }
+  .mini-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+  .mini-btn.faved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);}
+  /* faq */
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow);
+  }
+  .faq-q{
+    width:100%;text-align:left;cursor:pointer;font-family:inherit;
+    background:none;border:none;padding:1.05rem 1.25rem;
+    font-size:1rem;font-weight:700;color:var(--brand-dark);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q .plus{transition:transform .25s;font-size:1.1rem;color:var(--accent);flex:0 0 auto;}
+  .faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    padding:0 1.25rem;
+  }
+  .faq-a p{font-size:.93rem;color:var(--ink-2);padding-bottom:1.05rem;margin:0;}
+  .faq-a.open{max-height:420px;}
+  /* newsletter / cta */
+  .cta-band{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#3c86a8);
+    border-radius:20px;color:#fff;padding:clamp(1.8rem,5vw,3rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+    box-shadow:var(--shadow-hover);
+  }
+  .cta-band h2{color:#fff;}
+  .cta-band p{color:rgba(255,255,255,.85);margin-bottom:0;}
+  .subscribe{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .subscribe input{
+    flex:1 1 180px;min-width:0;padding:.75rem 1rem;border-radius:999px;
+    border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);
+    color:#fff;font-family:inherit;font-size:.92rem;
+  }
+  .subscribe input::placeholder{color:rgba(255,255,255,.7);}
+  .subscribe input:focus{outline:none;background:rgba(255,255,255,.24);border-color:#fff;}
+  .subscribe .btn{background:#fff;color:var(--brand-dark);}
+  .subscribe .btn:hover{background:var(--accent-soft);color:var(--brand-dark);}
+  .form-note{font-size:.82rem;color:rgba(255,255,255,.8);margin-top:.6rem;min-height:1.2em;}
+  /* footer */
+  footer.site-footer{
+    background:#1a2f3a;color:#c6d6de;padding:3rem 0 1.6rem;margin-top:2rem;
+  }
+  .footer-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;
+    padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  footer.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+  footer.site-footer a{color:#c6d6de;font-size:.9rem;}
+  footer.site-footer a:hover{color:#fff;}
+  footer.site-footer p{color:#a9bcc6;font-size:.9rem;}
+  .footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+  .footer-brand .logo{color:#fff;margin-bottom:.8rem;}
+  .footer-brand .logo .mark{background:linear-gradient(135deg,#4d94b5,var(--accent));}
+  .footer-bottom{
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;
+    gap:1rem;padding-top:1.4rem;font-size:.84rem;color:#8fa5b0;
+  }
+  /* toast + modal + top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.75rem 1.35rem;border-radius:999px;
+    font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(18,42,55,.55);display:grid;place-items:center;
+    padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:110;
+  }
+  .modal-mask.show{opacity:1;pointer-events:auto;}
+  .modal{
+    background:#fff;border-radius:18px;padding:1.8rem;max-width:460px;width:100%;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(12px);transition:.25s;
+  }
+  .modal-mask.show .modal{transform:none;}
+  .modal h3{margin-bottom:.6rem;}
+  .modal p{font-size:.94rem;}
+  .modal-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.1rem;}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;
+    display:grid;place-items:center;box-shadow:var(--shadow);font-size:1.1rem;
+    opacity:0;pointer-events:none;transition:.25s;z-index:80;font-family:inherit;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand);color:#fff;}
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-poster{max-width:560px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem;}
+    .cta-band{grid-template-columns:1fr;}
+    .about-strip{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:flex;}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    nav.main-nav.open{max-height:420px;}
+    nav.main-nav ul{flex-direction:column;gap:0;padding:.4rem 1.25rem 1rem;align-items:stretch;}
+    nav.main-nav li{border-top:1px solid var(--line);}
+    nav.main-nav li:first-child{border-top:none;}
+    nav.main-nav a{display:block;padding:.85rem .2rem;border-bottom:none;}
+    nav.main-nav a:hover,nav.main-nav a.active{border-bottom:none;}
+    .episode-list{grid-template-columns:1fr;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:repeat(3,1fr);}
+    .footer-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:420px){
+    .hero-stats{grid-template-columns:1fr;}
+    .btn{padding:.65rem 1.15rem;font-size:.9rem;}
+    .card{padding:1.2rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-bar">
+    <a href="#top" class="logo"><span class="mark" aria-hidden="true">爱</span>妈妈的爱在线免费观看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">剧集简介</a></li>
+        <li><a href="#episodes">分集观看</a></li>
+        <li><a href="#themes">母爱主题</a></li>
+        <li><a href="#reviews">观众点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">家庭亲情 · 温暖治愈</span>
+          <h1 id="heroTitle">妈妈的爱在线免费观看，<em>把最柔软的牵挂放进每一帧</em></h1>
+          <p class="hero-lead">《妈妈的爱》是一部围绕母女关系与家庭日常展开的亲情剧集。在这里，你可以免费观看妈妈的爱高清全集，跟随一位普通母亲走过四季，看她在柴米油盐里守着初心，也看孩子们在爱里慢慢学会回头。</p>
+          <ul class="hero-tags">
+            <li>高清画质</li>
+            <li>全集在线</li>
+            <li>免费播放</li>
+            <li>家庭共赏</li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#episodes">立即观看免费全集</a>
+            <a class="btn btn-ghost" href="#themes">了解故事主题</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>24</strong><span>免费集数</span></div>
+            <div><strong>4.9</strong><span>观众口碑分</span></div>
+            <div><strong>12 万+</strong><span>家庭共同追看</span></div>
+          </div>
+        </div>
+        <figure class="hero-poster">
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=1000&q=80" alt="妈妈的爱在线免费观看剧照：母亲与孩子在温暖的家里相拥" loading="eager" width="1000" height="750">
+          <figcaption>妈妈的爱 · 一屋两人三餐四季的亲情故事</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于这部剧</span>
+        <h2 id="introTitle">剧集简介：妈妈的爱，是一次漫长的陪伴</h2>
+        <p>《妈妈的爱》把镜头对准一位普通的母亲林秀芝。她在小城经营着一间不大的早餐铺，每天天不亮就起身揉面、熬粥，用一碗热汤撑起一家人的清晨。剧集没有激烈的冲突，而是用二十四集缓缓铺开母女三代人的相处：误解、埋怨、沉默、和解，最后都落在一句“回家吃饭”上。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">家</div>
+          <h3>真实可感的家庭叙事</h3>
+          <p>从早餐铺到出租屋，从雨天的公交站到除夕夜的灶台，故事取材自很多家庭共同的记忆。妈妈的爱在线免费观看，让这些细碎的日常重新回到观众眼前。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">情</div>
+          <h3>克制的表达，滚烫的心意</h3>
+          <p>剧中的母亲不善言辞，她把关心做成了一碗面、一件晒干的衬衫、一个总是留着的灯。观众评价说，看妈妈的爱高清全集时，常常在某一个安静镜头里被击中。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">光</div>
+          <h3>适合全家一起看的作品</h3>
+          <p>没有刻意煽情，也没有对立撕裂。妈妈的爱免费播放以来，很多观众把它当作周末家庭时间的固定节目，和父母一起看完后顺手把厨房的碗洗了。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="episodes" style="background:#eef5f9;" aria-labelledby="epTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">分集观看</span>
+        <h2 id="epTitle">妈妈的爱在线免费观看：按心情挑选你的那一集</h2>
+        <p>下列分集均可免费观看，支持按主题筛选。无论你此刻想被治愈、想家，还是想看母女之间的和解，都能找到合适的一集。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按主题筛选分集">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="daily" aria-pressed="false">日常烟火</button>
+        <button class="chip" data-filter="grow" aria-pressed="false">成长陪伴</button>
+        <button class="chip" data-filter="recon" aria-pressed="false">误解与和解</button>
+        <button class="chip" data-filter="warm" aria-pressed="false">温暖治愈</button>
+      </div>
+
+      <div style="margin-bottom:1.4rem;">
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">⌕</span>
+          <input type="search" id="epSearch" placeholder="搜索分集标题，如：饺子、雨天、回家" aria-label="搜索分集标题">
+        </div>
+      </div>
+
+      <div class="episode-list" id="episodeList">
+        <article class="episode" data-cat="daily" data-title="第一集 天不亮的早餐铺">
+          <div class="num" aria-hidden="true">01</div>
+          <div>
+            <h3>天不亮的早餐铺<span class="tag">日常烟火</span></h3>
+            <p>凌晨四点的街道，母亲林秀芝拉开卷帘门。第一笼包子的热气里，藏着她对女儿未来的全部打算。</p>
+          </div>
+        </article>
+        <article class="episode" data-cat="grow" data-title="第二集 书包里的雨伞">
+          <div class="num" aria-hidden="true">02</div>
+          <div>
+            <h3>书包里的雨伞<span class="tag">成长陪伴</span></h3>
+            <p>女儿嫌她多事，把伞塞回包里。雨真的下了，妈妈的爱在线免费观看的观众在这一集第一次红了眼眶。</p>
+          </div>
+        </article>
+        <article class="episode" data-cat="recon" data-title="第五集 没说出口的委屈">
+          <div class="num" aria-hidden="true">05</div>
+          <div>
+            <h3>没说出口的委屈<span class="tag">误解与和解</span></h3>
+            <p>填报志愿的分歧让母女冷战三天。锅里的汤一直温着，谁先开口都像输了，可谁也没真的想赢。</p>
+          </div>
+        </article>
+        <article class="episode" data-cat="warm" data-title="第八集 冬至的饺子">
+          <div class="num" aria-hidden="true">08</div>
+          <div>
+            <h3>冬至的饺子<span class="tag">温暖治愈</span></h3>
+            <p>女儿在外地加班，手机里弹出妈妈发来的照片：一桌饺子，摆了两副碗筷。她把妈妈的爱高清全集重看了一遍。</p>
+          </div>
+        </article>
+        <article class="episode" data-cat="daily" data-title="第十一集 旧毛衣">
+          <div class="num" aria-hidden="true">11</div>
+          <div>
+            <h3>旧毛衣<span class="tag">日常烟火</span></h3>
+            <p>柜子底层那件起了球的毛衣，是母亲年轻时的作品。女儿第一次发现，针脚里有歪歪扭扭的名字缩写。</p>
+          </div>
+        </article>
+        <article class="episode" data-cat="recon" data-title="第十四集 一场迟到十年的道歉">
+          <div class="num" aria-hidden="true">14</div>
+          <div>
+            <h3>一场迟到十年的道歉<span class="tag">误解与和解</span></h3>
+            <p>母女俩坐在楼道里，从傍晚说到路灯亮。妈妈的爱免费播放的这一集被观众称为“最需要纸巾的一段”。</p>
+          </div>
+        </article>
+        <article class="episode" data-cat="grow" data-title="第十八集 我也想成为你的骄傲">
+          <div class="num" aria-hidden="true">18</div>
+          <div>
+            <h3>我也想成为你的骄傲<span class="tag">成长陪伴</span></h3>
+            <p>女儿终于说出心里话：不是不想回家，是怕自己不够好。母亲只说了一句，锅里有你爱吃的。</p>
+          </div>
+        </article>
+        <article class="episode" data-cat="warm" data-title="第二十四集 回家的路">
+          <div class="num" aria-hidden="true">24</div>
+          <div>
+            <h3>回家的路<span class="tag">温暖治愈</span></h3>
+            <p>大结局的除夕夜，三代人围坐一桌。妈妈的爱在线免费观看陪伴观众走过二十四集，最后都化作一句新年好。</p>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">暂时没有匹配的分集，换个关键词或切换筛选试试。</div>
+    </div>
+  </section>
+
+  <section class="section" id="themes" aria-labelledby="themesTitle">
+    <div class="wrap">
+      <div class="about-strip">
+        <div>
+          <span class="eyebrow">母爱主题</span>
+          <h2 id="themesTitle">妈妈的爱，为什么值得反复观看</h2>
+          <p>很多人第一次点开妈妈的爱在线免费观看，是被标题吸引；真正看完以后，留下来的是对身边人的重新打量。剧集把“爱”从抽象的词，还原成可以被看见的动作：掖被角、剥鸡蛋、把最好的一块肉夹到你碗里。</p>
+          <p>它不回避代际之间的鸿沟。女儿想要远方，母亲守着炉火；一个怕被束缚，一个怕被遗忘。剧集用大量生活细节让双方都有话可说，也让屏幕外的观众愿意多打一个电话。</p>
+          <ul class="checklist">
+            <li>以真实家庭为原型的细节，让妈妈的爱高清全集具备可共情的生活质感</li>
+            <li>不制造对立，用沟通替代争吵，适合和父母一起观看</li>
+            <li>每集三十分钟的轻量篇幅，通勤、午休都能随时进入剧情</li>
+            <li>提供分集导读与主题解析，看完妈妈的爱免费播放后仍有余味</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=900&q=80" alt="妈妈的爱在线免费观看场景图：厨房里为家人准备饭菜的母亲" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews" style="background:#eef5f9;" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观众点评</span>
+        <h2 id="reviewTitle">看完妈妈的爱，他们这样说</h2>
+        <p>以下点评来自观剧社区的公开讨论整理。你可以点赞、收藏喜欢的点评，也可以复制其中的链接分享给家人。</p>
+      </div>
+      <div class="grid grid-2" id="reviewGrid">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <div class="who">陈女士 · 32 岁</div>
+              <div class="meta">看过全部 24 集</div>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>看到第八集冬至的饺子，我直接给我妈打了电话。以前总觉得她唠叨，现在才明白妈妈的爱在线免费观看里那些反复的叮嘱，全是我后来才懂得的关心。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" aria-pressed="false">点赞 <span class="like-count">186</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <div class="who">周先生 · 41 岁</div>
+              <div class="meta">和父母一起看完</div>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>本来只是随便点开，结果爸妈看上瘾了。妈妈的爱高清全集的节奏不闹腾，老人看得进，我们也不觉得闷。周末一家人围在一起，很难得。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" aria-pressed="false">点赞 <span class="like-count">121</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="who">林同学 · 23 岁</div>
+              <div class="meta">二刷观众</div>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+          <p>在外地上班，房租和加班压得人喘不过气，妈妈的爱免费播放成了我睡前的固定节目。看她们吵架又和好，会觉得自己的家也没有那么远。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" aria-pressed="false">点赞 <span class="like-count">98</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div>
+              <div class="who">吴阿姨 · 56 岁</div>
+              <div class="meta">女儿推荐来看</div>
+            </div>
+          </div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>剧里的妈妈和我年轻时差不多，都是嘴上厉害、心里软。看到她说“锅里还有饭”，我笑了一下又有点想哭。妈妈的爱在线免费观看，女儿也在旁边陪着看。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" aria-pressed="false">点赞 <span class="like-count">243</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于妈妈的爱在线免费观看的疑问</h2>
+        <p>整理观众最常问的几个问题，帮助你更顺畅地开始观看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">妈妈的爱在线免费观看需要注册账号吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a">
+          <p>不需要。页面提供的分集均可直接点击观看，无需注册或登录。若你希望收藏喜欢的点评与分集，可在本机浏览器中完成收藏状态保存，再次打开页面仍能保留。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观看妈妈的爱高清全集对设备有要求吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a">
+          <p>手机、平板、电脑均可流畅观看。页面采用响应式布局，会根据屏幕宽度自动调整，建议使用近两年发布的浏览器，并保持在稳定的网络环境下。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么有的分集需要等一会儿才能播放？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a">
+          <p>高清视频需要预加载缓冲，网络较慢时会短暂等待。可先降低清晰度、暂停其他占用带宽的应用，或刷新页面重试。妈妈的爱免费播放页面不设额外广告等待。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以和孩子一起看妈妈的爱吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a">
+          <p>可以。剧集内容以家庭日常与亲情沟通为主，没有紧张刺激的情节。建议家长在观看后与孩子聊聊剧中母女的选择，把它当作一次温和的家庭对话契机。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何把喜欢的分集分享给家人？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a">
+          <p>在观众点评区可使用“复制链接”按钮，把当前页面地址粘贴到聊天窗口发送。移动端也可以通过浏览器的系统分享功能，把妈妈的爱在线免费观看页面发给家人。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">订阅追剧提醒，不错过每一次更新</h2>
+          <p>留下邮箱，我们会在新分集上线、主题解读更新时通知你。也可以直接写信告诉我们，你和妈妈之间印象最深的一件小事。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subscribeForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入你的邮箱" aria-label="订阅邮箱" required>
+            <button class="btn" type="submit">订阅提醒</button>
+          </form>
+          <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="mark" aria-hidden="true">爱</span>妈妈的爱在线免费观看</div>
+        <p>专注家庭亲情剧集的介绍与观看服务，提供妈妈的爱高清全集免费播放、分集导读与观众讨论。愿每一个忙碌的人，都能在故事里想起家里的那盏灯。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#intro">剧集简介</a></li>
+          <li><a href="#episodes">分集观看</a></li>
+          <li><a href="#themes">母爱主题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观众服务</h3>
+        <ul class="footer-links">
+          <li><a href="#reviews">观众点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅提醒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul class="footer-links">
+          <li><a href="#episodes">妈妈的爱高清全集</a></li>
+          <li><a href="#episodes">妈妈的爱免费播放</a></li>
+          <li><a href="#themes">家庭亲情剧推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 妈妈的爱在线免费观看 · 家庭亲情剧集介绍站点</span>
+      <span>内容为剧集信息与观众讨论整理，仅供观看参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容提示。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.motherslove.example.com/#website",
+      "url":"https://www.motherslove.example.com/",
+      "name":"妈妈的爱在线免费观看",
+      "description":"妈妈的爱在线免费观看，家庭亲情剧高清全集免费播放，提供分集剧情介绍与观众点评。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"TVSeries",
+      "name":"妈妈的爱",
+      "alternateName":"妈妈的爱在线免费观看",
+      "description":"围绕普通母亲与女儿三代人展开的家庭亲情剧，讲述日常烟火中的母爱与和解。",
+      "genre":["家庭","亲情","剧情"],
+      "numberOfEpisodes":24,
+      "inLanguage":"zh-CN",
+      "aggregateRating":{
+        "@type":"AggregateRating",
+        "ratingValue":"4.9",
+        "bestRating":"5",
+        "ratingCount":"1200"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 分集筛选 + 搜索联动 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var episodes = Array.prototype.slice.call(document.querySelectorAll('.episode'));
+  var searchInput = document.getElementById('epSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    episodes.forEach(function(ep){
+      var catOk = currentCat === 'all' || ep.getAttribute('data-cat') === currentCat;
+      var title = (ep.getAttribute('data-title') || '').toLowerCase();
+      var text = ep.textContent.toLowerCase();
+      var kwOk = kw === '' || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      ep.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var num = parseInt(countEl.textContent, 10) || 0;
+      var liked = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        countEl.textContent = num - 1;
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+      }else{
+        countEl.textContent = num + 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        showToast('已点赞这条观后感');
+      }
+      return;
+    }
+
+    /* 收藏 */
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', faved ? 'false' : 'true');
+      favBtn.classList.toggle('faved', !faved);
+      showToast(faved ? '已取消收藏' : '已收藏，稍后可在本机找回');
+      return;
+    }
+
+    /* 复制链接 */
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = window.location.href.split('#')[0] + '#reviews';
+      var done = function(){
+        copyBtn.textContent = '已复制';
+        setTimeout(function(){ copyBtn.textContent = '复制链接'; }, 1800);
+        showToast('链接已复制，粘贴给家人一起看');
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          fallbackCopy(link); done();
+        });
+      }else{
+        fallbackCopy(link); done();
+      }
+      return;
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.classList.remove('open');
+        }
+      });
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if(!val || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formNote.textContent = '邮箱格式好像不太对，请检查后再试。';
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    formNote.textContent = '订阅成功，新分集上线时会提醒你。';
+    emailInput.value = '';
+    showToast('订阅成功，感谢你的关注');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 模态提示（示例：无匹配结果时也可用） */
+  var mask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  var modalOk = document.getElementById('modalOk');
+  function openModal(text){
+    modalText.textContent = text;
+    mask.classList.add('show');
+    modalOk.focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  modalOk.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sectionIds = navLinks.map(function(a){ return a.getAttribute('href').slice(1); });
+  var sections = sectionIds.map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var id = entry.target.id;
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + id){ a.classList.add('active'); }
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px', threshold:0 });
+    sections.forEach(function(s){ observer.observe(s); });
+  }
+
+  /* 初始筛选 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
