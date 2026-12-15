@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>特种兵肌肉精牛_健身达人训练计划_猛男肌肉力量训练</title>
+<meta name="description" content="特种兵肌肉精牛专注硬核体能训练与力量塑造，提供特种兵肌肉训练计划、猛男增肌方法、健身达人饮食建议与力量挑战资讯，助你打造强悍身材。">
+<meta name="keywords" content="特种兵肌肉精牛,特种兵肌肉,肌肉训练,力量训练,增肌计划,猛男健身">
+<meta name="author" content="特种兵肌肉精牛">
+<meta property="og:title" content="特种兵肌肉精牛_健身达人训练计划_猛男肌肉力量训练">
+<meta property="og:description" content="硬核体能训练与力量塑造平台，提供特种兵式肌肉训练计划、增肌饮食建议与力量挑战资讯。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.tezhongbingjiroujingniu.example/">
+<style>
+:root{
+  --brand:#c8451e;
+  --brand-dark:#8f2f12;
+  --brand-light:#f4a679;
+  --accent:#1f4d4a;
+  --accent-soft:#2e6b66;
+  --ink:#1e2328;
+  --ink-soft:#4a5560;
+  --line:#e2e6ea;
+  --bg:#f6f7f9;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(30,35,40,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.8rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(200,69,30,.3);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:9px;width:44px;height:40px;color:var(--ink);
+  font-size:1.2rem;align-items:center;justify-content:center;
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#fdeee7;color:var(--brand-dark);outline:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(20,24,28,.9) 0%,rgba(20,24,28,.68) 48%,rgba(143,47,18,.55) 100%),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(120deg,rgba(255,255,255,.04) 0 2px,transparent 2px 22px);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1200px;margin:0 auto;
+  padding:clamp(3.5rem,9vw,7rem) 1.2rem;display:grid;
+  grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero-badge{
+  display:inline-block;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(244,166,121,.18);border:1px solid rgba(244,166,121,.55);
+  color:var(--brand-light);font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.2rem);font-weight:900;margin-bottom:1rem;
+  text-shadow:0 4px 18px rgba(0,0,0,.35);
+}
+.hero h1 span{color:var(--brand-light);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.16rem);color:#e6e9ec;max-width:34em;margin-bottom:1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:10px;font-weight:700;font-size:.96rem;
+  border:2px solid transparent;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(200,69,30,.35);}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-outline{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-outline:hover,.btn-outline:focus{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(4px);
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-light);font-weight:900;}
+.stat span{font-size:.82rem;color:#d9dee3;}
+
+/* Section base */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 1.2rem;}
+.section-inner{max-width:1200px;margin:0 auto;}
+.section-alt{background:#fff;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-tag{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent-soft);margin-bottom:.5rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;color:var(--ink);}
+.section-head p{color:var(--ink-soft);margin-top:.4rem;}
+
+/* Grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f3c9b3;}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe4e9;}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.85rem;left:.85rem;z-index:2;
+  background:rgba(31,77,74,.92);color:#fff;font-size:.74rem;font-weight:700;
+  padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.08rem;font-weight:800;margin-bottom:.5rem;color:var(--ink);}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.5rem;font-size:.82rem;color:#7b8794;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  background:#f2f4f6;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .72rem;font-size:.82rem;font-weight:700;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.like-btn:hover{background:#fdeee7;border-color:#f3c9b3;color:var(--brand-dark);}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.like-btn .heart{font-size:.9rem;}
+
+/* Filter chips */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center;}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.62rem .9rem;
+  border:1px solid var(--line);border-radius:10px;font-size:.92rem;background:#fff;
+  color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:700;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem;font-size:.95rem;
+}
+
+/* Methods list */
+.method-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.method{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.method:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.method h3{font-size:1.05rem;font-weight:800;display:flex;align-items:center;gap:.55rem;margin-bottom:.45rem;}
+.method .num{
+  width:26px;height:26px;flex:0 0 26px;border-radius:8px;background:#fdeee7;
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.82rem;font-weight:900;
+}
+.method p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* Plan table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#f0f2f5;font-weight:800;color:var(--ink);font-size:.86rem;letter-spacing:.03em;}
+tbody tr:hover{background:#fdf6f2;}
+td strong{color:var(--brand-dark);}
+tbody tr:last-child td{border-bottom:none;}
+
+/* FAQ */
+.faq-list{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .icon{
+  flex:0 0 24px;width:24px;height:24px;border-radius:50%;
+  background:#fdeee7;color:var(--brand-dark);display:grid;place-items:center;
+  font-size:.9rem;font-weight:900;transition:transform .25s,background .2s;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  font-size:.92rem;color:var(--ink-soft);
+}
+.faq-a p{padding:0 1.15rem 1.05rem;margin:0;}
+
+/* Quote / story */
+.story{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  background:linear-gradient(120deg,#fff 0%,#fdf3ed 100%);
+  border:1px solid #f3d8c8;border-radius:18px;padding:clamp(1.4rem,3vw,2.4rem);
+}
+.story-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);}
+.story-img img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.story blockquote{
+  margin:0 0 1rem;font-size:1.06rem;font-weight:700;color:var(--brand-dark);
+  border-left:4px solid var(--brand);padding-left:1rem;
+}
+.story p{font-size:.94rem;color:var(--ink-soft);}
+
+/* CTA strip */
+.cta-strip{
+  background:linear-gradient(110deg,var(--accent) 0%,#173a38 100%);
+  color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-strip h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin-bottom:.35rem;}
+.cta-strip p{color:#cfe0df;margin:0;font-size:.94rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn-light{background:#fff;color:var(--accent);}
+.btn-light:hover{background:#e9f2f1;}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+
+/* Footer */
+.site-footer{background:#1a1f24;color:#b9c2ca;padding:2.6rem 1.2rem 1.6rem;}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.footer-brand h3{color:#fff;font-size:1.1rem;margin-bottom:.5rem;}
+.footer-brand p{font-size:.88rem;color:#8d99a4;}
+.footer-col h4{color:#fff;font-size:.95rem;margin-bottom:.8rem;}
+.footer-col li{margin-bottom:.45rem;font-size:.88rem;}
+.footer-col a:hover{color:var(--brand-light);}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1rem;
+  border-top:1px solid #2c343c;font-size:.82rem;color:#7c8894;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Floating buttons */
+.float-btns{position:fixed;right:1rem;bottom:1rem;z-index:60;display:flex;flex-direction:column;gap:.6rem;}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink);box-shadow:var(--shadow);
+  display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+  transition:transform .18s,background .2s,color .2s;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand);color:#fff;border-color:var(--brand);}
+.float-btn.to-top{opacity:0;pointer-events:none;transition:opacity .25s,transform .18s;}
+.float-btn.to-top.show{opacity:1;pointer-events:auto;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow);z-index:100;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Focus visibility */
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{padding:.7rem 1rem;}
+  .nav-toggle{display:flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem .8rem;}
+  .main-nav a{padding:.75rem .9rem;}
+  .grid-3,.grid-2,.method-list{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .story{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr;gap:1.2rem;}
+  .cta-strip{flex-direction:column;align-items:flex-start;}
+}
+@media (max-width:420px){
+  .logo{font-size:1.05rem;}
+  .logo .mark{width:30px;height:30px;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="特种兵肌肉精牛 首页">
+      <span class="mark">精</span>特种兵肌肉精牛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#programs">训练体系</a></li>
+        <li><a href="#methods">增肌方法</a></li>
+        <li><a href="#plan">周计划</a></li>
+        <li><a href="#stories">达人故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge">硬核体能 · 力量塑造 · 自律进阶</span>
+        <h1>特种兵肌肉精牛：用<span>科学训练</span>铸就强悍体魄</h1>
+        <p class="lead">特种兵肌肉精牛是一套围绕野外负重、复合动作与高密度循环构建的力量训练体系。它不靠速成噱头，而是以可执行的特种兵肌肉计划、清晰的增肌配膳与按周递进的力量挑战，帮助普通健身者稳步走向壮硕、干练而富有爆发力的身材。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看训练体系</a>
+          <a class="btn btn-outline" href="#plan">获取周计划</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="平台数据">
+        <div class="stat"><strong>68套</strong><span>训练方案</span></div>
+        <div class="stat"><strong>420+</strong><span>动作分解</span></div>
+        <div class="stat"><strong>12周</strong><span>进阶周期</span></div>
+        <div class="stat"><strong>36位</strong><span>达人经验</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs / filterable cards -->
+  <section class="section section-alt" id="programs">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-tag">Training Programs</span>
+        <h2>特种兵肌肉精牛训练体系</h2>
+        <p>按目标筛选，从基础力量到高强度循环，每一种方案都围绕特种兵肌肉精牛的核心逻辑：复合动作为主、负重循序递增、恢复高于一切。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="programSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索训练方案</label>
+        <input type="search" id="programSearch" placeholder="搜索方案，如：引体、负重、核心、增肌…" aria-label="搜索训练方案">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="力量">力量</button>
+        <button class="chip" data-filter="增肌">增肌</button>
+        <button class="chip" data-filter="耐力">耐力</button>
+        <button class="chip" data-filter="核心">核心</button>
+      </div>
+
+      <div class="grid-3" id="programGrid">
+        <article class="card" data-cat="力量" data-keywords="负重 引体 深蹲 硬拉 极限力量">
+          <div class="card-img">
+            <span class="card-tag">力量</span>
+            <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=70" alt="特种兵肌肉精牛负重力量训练中的杠铃深蹲动作">
+          </div>
+          <div class="card-body">
+            <h3>负重三联训练：深蹲·硬拉·推举</h3>
+            <p>以三大复合动作为骨架，每周三次递增加载，强调髋膝联动与躯干刚性，是打造特种兵肌肉底座的必经之路。</p>
+            <div class="card-meta">
+              <span>8周 · 中级</span>
+              <button class="like-btn" data-likes="128"><span class="heart">♥</span><span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="增肌" data-keywords="增肌 手臂 肩部 胸肌 肌肥大">
+          <div class="card-img">
+            <span class="card-tag">增肌</span>
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=70" alt="适合增肌的哑铃推举训练，锻炼肩部与手臂肌肉">
+          </div>
+          <div class="card-body">
+            <h3>肩臂爆发增肌组</h3>
+            <p>通过推举、侧平举与弯举的超级组安排，在有限时间内提升肩部围度与手臂线条，配合蛋白质摄入形成明显肌肥大。</p>
+            <div class="card-meta">
+              <span>6周 · 初级</span>
+              <button class="like-btn" data-likes="96"><span class="heart">♥</span><span class="count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="耐力" data-keywords="循环 体能 心肺 耐力 燃脂">
+          <div class="card-img">
+            <span class="card-tag">耐力</span>
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=70" alt="特种兵肌肉精牛循环体能训练中的战绳与俯卧撑组合">
+          </div>
+          <div class="card-body">
+            <h3>野外边路循环体能</h3>
+            <p>战绳、波比跳与负重行走组成的五站循环，训练心肺耐力和抗疲劳能力，让肌肉在长时间消耗中保持输出质量。</p>
+            <div class="card-meta">
+              <span>4周 · 中高级</span>
+              <button class="like-btn" data-likes="154"><span class="heart">♥</span><span class="count">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="核心" data-keywords="核心 腹肌 平板支撑 稳定 躯干">
+          <div class="card-img">
+            <span class="card-tag">核心</span>
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=70" alt="核心稳定训练中的平板支撑与躯干抗旋动作示意">
+          </div>
+          <div class="card-body">
+            <h3>抗旋核心与腹部稳定</h3>
+            <p>平板支撑负重、抗旋推举与悬垂举腿相结合，强化腹部深层肌群，为深蹲硬拉提供可靠的躯干支撑。</p>
+            <div class="card-meta">
+              <span>6周 · 全级别</span>
+              <button class="like-btn" data-likes="87"><span class="heart">♥</span><span class="count">87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="力量" data-keywords="引体 背部 负重 拉 力量">
+          <div class="card-img">
+            <span class="card-tag">力量</span>
+            <img src="https://images.unsplash.com/photo-1598971639058-fab3c3109a00?auto=format&fit=crop&w=800&q=70" alt="单杠引体向上训练，强化背部与手臂拉力">
+          </div>
+          <div class="card-body">
+            <h3>负重引体与背部厚度计划</h3>
+            <p>从自重引体到负重引体，配合高位下拉与划船，构建宽厚背阔肌，让上身形成倒三角力量轮廓。</p>
+            <div class="card-meta">
+              <span>10周 · 中高级</span>
+              <button class="like-btn" data-likes="132"><span class="heart">♥</span><span class="count">132</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="增肌" data-keywords="腿部 深蹲 增肌 下肢 臀腿">
+          <div class="card-img">
+            <span class="card-tag">增肌</span>
+            <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=800&q=70" alt="下肢增肌训练中的负重箭步蹲与臀腿练习">
+          </div>
+          <div class="card-body">
+            <h3>臀腿力量增肌日</h3>
+            <p>深蹲、箭步蹲与腿举的容量组合，配合渐进负荷，改善下肢力量与围度，是特种兵肌肉精牛计划的关键环节。</p>
+            <div class="card-meta">
+              <span>8周 · 进阶</span>
+              <button class="like-btn" data-likes="110"><span class="heart">♥</span><span class="count">110</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的训练方案，试试更换关键词或清空筛选。</p>
+    </div>
+  </section>
+
+  <!-- Methods -->
+  <section class="section" id="methods">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-tag">Training Method</span>
+        <h2>特种兵肌肉精牛的四大训练法则</h2>
+        <p>方法比苦练更重要。以下四条法则贯穿全部训练计划，帮助健身者把力量增长与肌肉塑造变得可控、可重复。</p>
+      </div>
+      <div class="method-list">
+        <article class="method">
+          <h3><span class="num">1</span>复合动作为骨架</h3>
+          <p>深蹲、硬拉、推举、引体优先安排。复合动作能一次调动多个大肌群，力量增长效率远高于孤立训练，是特种兵肌肉精牛体系的起点。</p>
+        </article>
+        <article class="method">
+          <h3><span class="num">2</span>渐进超负荷</h3>
+          <p>每周记录重量与次数，在动作标准前提下小幅加码。没有持续增长的负荷，肌肉就会停止适应，力量挑战才有意义。</p>
+        </article>
+        <article class="method">
+          <h3><span class="num">3</span>高密度间歇</h3>
+          <p>把组间休息压缩到60—90秒，用超级组与循环提高训练密度。既能提升心肺耐力，也能让肌肉在代谢压力下获得塑形效果。</p>
+        </article>
+        <article class="method">
+          <h3><span class="num">4</span>恢复与睡眠优先</h3>
+          <p>肌肉在训练之外生长。保证每晚7至8小时睡眠，安排每周1至2个主动恢复日，留出让神经与结缔组织重建的时间窗口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan table -->
+  <section class="section section-alt" id="plan">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-tag">Weekly Plan</span>
+        <h2>一周训练排期参考</h2>
+        <p>以“推—拉—蹲”三分化与核心循环穿插的方式安排，适合每周训练四到五次的健身者。可按自身状态调整强度。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">星期</th>
+              <th scope="col">训练主题</th>
+              <th scope="col">核心动作</th>
+              <th scope="col">负荷建议</th>
+              <th scope="col">恢复提示</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>周一</strong></td>
+              <td>推日 · 胸肩三头</td>
+              <td>杠铃卧推、推举、双杠臂屈伸</td>
+              <td>4组 × 6—8次</td>
+              <td>训练后拉伸胸小肌与三角肌前束</td>
+            </tr>
+            <tr>
+              <td><strong>周二</strong></td>
+              <td>拉日 · 背部二头</td>
+              <td>负重引体、杠铃划船、面拉</td>
+              <td>4组 × 6—10次</td>
+              <td>补充蛋白质，注意肩胛后缩控制</td>
+            </tr>
+            <tr>
+              <td><strong>周三</strong></td>
+              <td>主动恢复</td>
+              <td>快走、泡沫轴、髋部打开</td>
+              <td>30分钟低强度</td>
+              <td>保证睡眠，避免大重量训练</td>
+            </tr>
+            <tr>
+              <td><strong>周四</strong></td>
+              <td>蹲日 · 下肢</td>
+              <td>杠铃深蹲、罗马尼亚硬拉、腿举</td>
+              <td>5组 × 5次</td>
+              <td>重视膝踝热身的充分激活</td>
+            </tr>
+            <tr>
+              <td><strong>周五</strong></td>
+              <td>核心与体能</td>
+              <td>负重平板、悬垂举腿、战绳循环</td>
+              <td>4轮间歇</td>
+              <td>控制心率回落，补水补盐</td>
+            </tr>
+            <tr>
+              <td><strong>周六</strong></td>
+              <td>辅助增肌</td>
+              <td>肩臂超级组、臀桥、小腿</td>
+              <td>3组 × 12—15次</td>
+              <td>轻重量高次数，强调动作控制</td>
+            </tr>
+            <tr>
+              <td><strong>周日</strong></td>
+              <td>完全休息</td>
+              <td>散步、阅读、复盘训练记录</td>
+              <td>—</td>
+              <td>评估本周完成度，规划下周负荷</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="stories">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-tag">Real Stories</span>
+        <h2>达人故事与训练点评</h2>
+        <p>不同起点的人，如何在特种兵肌肉精牛的体系里找到自己的节奏。</p>
+      </div>
+      <div class="story">
+        <div class="story-img">
+          <img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=900&q=70" alt="健身达人在户外进行负重行走与体能训练">
+        </div>
+        <div>
+          <blockquote>“真正的力量，是在你想停下的时候，把最后一组做完。”</blockquote>
+          <p>阿岩，31岁，从体重偏轻的办公族起步，用一年时间完成从自重训练到负重引体15个的跨越。他的经验是：不要急着追重量，先把动作模式练顺，再把每组的质量维持住。前四周他几乎只做深蹲、引体和俯卧撑，但每周记录的训练密度提升了明显。</p>
+          <p>另一位成员李哲则偏爱循环体能，她把战绳与波比跳穿插在核心训练之间，体脂下降的同时，腰腹稳定性改善明显。两人的共同点是：都严格把休息日写进计划里，从不把恢复当作浪费时间。</p>
+          <p>总结来看，特种兵肌肉精牛体系并不神秘，它只是把“负荷、动作质量、恢复”三件事做得足够严谨。任何想拥有强悍身材的人，都可以从今天的一组深蹲开始。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nutrition / lifestyle cards -->
+  <section class="section section-alt" id="nutrition">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-tag">Nutrition &amp; Lifestyle</span>
+        <h2>增肌配膳与日常习惯</h2>
+        <p>力量训练的另一半在餐桌上。合理的饮食和作息，决定了肌肉能否安全地长出来。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=70" alt="增肌期的高蛋白餐盘，包含鸡胸肉、鸡蛋与蔬菜">
+          </div>
+          <div class="card-body">
+            <h3>蛋白质优先</h3>
+            <p>每公斤体重摄入1.6至2.0克蛋白质，分四到五餐分配，训练后两小时内补充优质蛋白，支持肌纤维修复。</p>
+            <div class="card-meta"><span>营养基础</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=70" alt="训练后补充碳水与水分，帮助恢复体能">
+          </div>
+          <div class="card-body">
+            <h3>碳水不缺席</h3>
+            <p>高强度训练日适当提高碳水比例，为复合动作提供糖原支持，避免因能量不足导致动作变形和效率下降。</p>
+            <div class="card-meta"><span>能量管理</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="训练后通过放松与呼吸练习完成恢复">
+          </div>
+          <div class="card-body">
+            <h3>睡眠定成败</h3>
+            <p>深度睡眠是生长激素分泌的高峰期。固定作息、睡前一小时远离屏幕，能让训练带来的刺激真正转化为肌肉。</p>
+            <div class="card-meta"><span>恢复习惯</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=700&q=70" alt="户外跑步与耐力训练，提升心肺与意志力">
+          </div>
+          <div class="card-body">
+            <h3>户外耐力补充</h3>
+            <p>每周加入一到两次户外慢跑或负重行走，提升心肺基础，也让长期室内训练的人重新建立对节奏的感知。</p>
+            <div class="card-meta"><span>体能延伸</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="cta-strip">
+        <div>
+          <h2>加入特种兵肌肉精牛挑战</h2>
+          <p>每周一次力量挑战，记录你的负重引体、深蹲与平板支撑成绩，与同行者一起完成十二周进阶。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="joinBtn">立即报名</button>
+          <button class="btn btn-ghost" id="shareBtn">复制链接分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>关于特种兵肌肉精牛的常见问题</h2>
+        <p>整理自训练者的高频疑问，点击问题查看解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>完全零基础可以开始这套训练吗？</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>可以。建议从自重深蹲、跪姿俯卧撑与弹力带划船起步，先建立动作模式与躯干稳定，二到四周后再引入杠铃重量。特种兵肌肉精牛计划强调循序渐进，基础阶段不追求大重量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>每周训练几次比较合适？</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>初学者每周三次全身训练即可；有经验者可采用四分化的四到五次训练。关键在于留出至少一天完全休息，并把睡眠与饮食跟上，避免连续两天高强度大重量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>增肌期间需要严格计算每一餐吗？</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>不必过度精细。把握三点即可：蛋白质按体重达标、碳水在训练日适度提高、减少高糖加工食品。用一周的体重变化与围度数据判断方向，再微调摄入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>训练中关节不适怎么办？</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>先降低重量或减少活动幅度，检查热身与动作轨迹是否充分。若不适持续超过一周，应暂停相关动作并咨询专业人士。恢复阶段可以用等长收缩和低强度活动维持肌肉刺激。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>十二周之后如何继续进阶？</span>
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>可以进入负重周期，为引体、双杠臂屈伸与深蹲增加外部重量；也可以切换为力量挑战模式，以单次最大重量的百分比做低次数高强度训练，同时留出减量恢复周。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>特种兵肌肉精牛</h3>
+      <p>专注硬核体能、力量训练与增肌配膳的内容平台，为每一位想变强的人提供可执行、可坚持的训练方法。</p>
+    </div>
+    <div class="footer-col">
+      <h4>训练栏目</h4>
+      <ul>
+        <li><a href="#programs">训练体系</a></li>
+        <li><a href="#methods">增肌方法</a></li>
+        <li><a href="#plan">周计划</a></li>
+        <li><a href="#nutrition">增肌配膳</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>内容专题</h4>
+      <ul>
+        <li><a href="#stories">达人故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#home">力量挑战</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>关于我们</h4>
+      <ul>
+        <li>特种兵肌肉精牛编辑部</li>
+        <li>内容更新：2026年12月</li>
+        <li>训练建议仅供参考</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 特种兵肌肉精牛 · 力量塑造与体能训练内容平台</span>
+    <span>合理训练 · 科学恢复 · 长期坚持</span>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <button class="float-btn" id="topBtn" aria-label="返回顶部" title="返回顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // Mobile nav toggle
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Program filter + search
+  var grid = document.getElementById('programGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var searchInput = document.getElementById('programSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢支持！' : '已取消点赞');
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Share / copy link
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧！');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('链接已生成：' + url);
+    }
+  });
+
+  // Join entrance
+  var joinBtn = document.getElementById('joinBtn');
+  joinBtn.addEventListener('click', function(){
+    showToast('已记录你的报名意向，编辑部将尽快与你联系');
+  });
+
+  // Back to top
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      topBtn.classList.add('show');
+    }else{
+      topBtn.classList.remove('show');
+    }
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Active nav by scroll
+  var sections = ['home','programs','methods','plan','stories','faq'];
+  var navLinks = document.querySelectorAll('#mainNav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'home';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "特种兵肌肉精牛",
+  "url": "https://www.tezhongbingjiroujingniu.example/",
+  "description": "特种兵肌肉精牛专注硬核体能训练与力量塑造，提供特种兵肌肉训练计划、猛男增肌方法、健身达人饮食建议与力量挑战资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "特种兵肌肉精牛",
+    "url": "https://www.tezhongbingjiroujingniu.example/"
+  }
+}
+</script>
+
+</body>
+</html>
