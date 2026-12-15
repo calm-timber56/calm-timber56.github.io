@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五一爆料网每日大赛_热门爆料每日大赛资讯_五一爆料网</title>
+<meta name="description" content="五一爆料网每日大赛官方门户，聚合每日爆料榜单、热门参赛作品与赛事日程，提供爆料投稿、投票榜单与实时资讯，每日更新。">
+<meta name="keywords" content="五一爆料网每日大赛,五一爆料网,每日大赛,热门爆料,爆料榜单,参赛作品">
+<meta name="theme-color" content="#123a5e">
+<link rel="canonical" href="https://www.wuyibaoLiao.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "五一爆料网每日大赛",
+  "url": "https://www.wuyibaoLiao.example/",
+  "description": "五一爆料网每日大赛官方门户，聚合每日爆料榜单、热门参赛作品与赛事日程，提供爆料投稿、投票榜单与实时资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wuyibaoLiao.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "五一爆料网每日大赛",
+  "alternateName": "五一爆料网",
+  "url": "https://www.wuyibaoLiao.example/",
+  "logo": "https://www.wuyibaoLiao.example/logo.png",
+  "foundingDate": "2019-05-01",
+  "areaServed": "CN",
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --brand:#123a5e;
+  --brand-2:#1d6f8b;
+  --accent:#e08a2e;
+  --accent-soft:#f6e3c8;
+  --ink:#1b2530;
+  --ink-2:#4a5a6a;
+  --line:#dfe6ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,58,94,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.brand .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;line-height:1.05;text-align:center;font-weight:700;
+}
+.brand small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:1px}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.mainnav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+nav.mainnav a:hover{background:#eaf1f7;color:var(--brand);text-decoration:none}
+nav.mainnav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2f4c 0%,#16496e 45%,#1d6f8b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(224,138,46,.35),transparent 42%),
+    radial-gradient(circle at 12% 82%,rgba(255,255,255,.14),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;padding:3.4rem 0 3rem}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:.4rem 0 .8rem;letter-spacing:.5px}
+.hero p.lead{font-size:1.02rem;color:#dce9f4;max-width:34rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.28);color:#fff;padding:.25rem .75rem;border-radius:999px;font-size:.82rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font-size:.95rem;font-weight:700;
+  padding:.7rem 1.25rem;border-radius:11px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#26170a}
+.btn-primary:hover{background:#f0a250;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,138,46,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;align-self:center;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:1.1rem;
+}
+.hero-stats div{padding:.35rem .2rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffd9a8}
+.hero-stats span{font-size:.82rem;color:#cfe0ee}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,2.8vw,1.75rem);margin:0 0 .5rem;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-2)}
+.eyebrow{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:800;text-transform:uppercase}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fbfdff;
+}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.84rem;color:var(--ink-2);width:100%}
+
+/* grid cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,58,94,.12);border-color:#c6d7e6}
+.card .thumb{aspect-ratio:16/9;background:#e8eff5;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tagline{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.74rem;font-weight:700;color:var(--brand-2);background:#eaf3f8;border-radius:6px;padding:.14rem .5rem}
+.tag.hot{color:#8a4c0c;background:var(--accent-soft)}
+.card h3{font-size:1.02rem;margin:0;line-height:1.5}
+.card p{margin:0;font-size:.89rem;color:var(--ink-2)}
+.card-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.act{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.34rem .66rem;font-size:.83rem;font-weight:600;transition:all .16s ease;display:inline-flex;gap:.3rem;align-items:center;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.fav.on{background:var(--accent);border-color:var(--accent);color:#26170a}
+.meta{margin-left:auto;font-size:.78rem;color:#7b8b9a}
+
+/* ranking list */
+.rank-list{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.rank-item{
+  display:flex;gap:.9rem;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.8rem;transition:border-color .18s ease,transform .18s ease;
+}
+.rank-item:hover{border-color:#c6d7e6;transform:translateX(3px)}
+.rank-no{
+  width:38px;height:38px;flex:0 0 auto;border-radius:11px;display:grid;place-items:center;
+  font-weight:800;color:#fff;background:var(--brand-2);
+}
+.rank-no.top{background:linear-gradient(135deg,#e08a2e,#c96a17)}
+.rank-item h3{font-size:.98rem;margin:0 0 .1rem}
+.rank-item p{margin:0;font-size:.83rem;color:var(--ink-2)}
+.rank-score{margin-left:auto;font-weight:800;color:var(--accent);font-size:.98rem}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4f9;color:var(--brand);font-size:.86rem;letter-spacing:.4px}
+tbody tr:hover{background:#f7fbfe}
+tbody tr:last-child td{border-bottom:0}
+.state{font-size:.76rem;font-weight:700;padding:.14rem .5rem;border-radius:6px}
+.state.live{background:#e6f6ee;color:#15704a}
+.state.soon{background:var(--accent-soft);color:#8a4c0c}
+
+/* two column text */
+.cols{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0;color:var(--brand);font-size:1.08rem}
+.panel ul{padding-left:1.2rem;margin:.6rem 0 0}
+.panel li{margin-bottom:.5rem;color:var(--ink-2);font-size:.93rem}
+figure{margin:0}
+figure img{border-radius:var(--radius);border:1px solid var(--line)}
+figcaption{font-size:.82rem;color:var(--ink-2);margin-top:.5rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;transition:border-color .18s ease;
+}
+details[open]{border-color:#bfd4e4}
+summary{cursor:pointer;font-weight:700;padding:.8rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 .9rem;color:var(--ink-2);font-size:.92rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(18,58,94,.3);transition:transform .3s ease;z-index:80;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(15,47,76,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.4rem;
+  box-shadow:0 20px 50px rgba(15,47,76,.35);max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand)}
+.modal-box p{font-size:.93rem;color:var(--ink-2)}
+.modal-box label{display:block;font-size:.86rem;font-weight:700;margin:.7rem 0 .25rem;color:var(--ink)}
+.modal-box input,.modal-box textarea,.modal-box select{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+.btn-sm{padding:.55rem 1rem;font-size:.9rem}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-line:hover{border-color:var(--brand-2);color:var(--brand)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,58,94,.3);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* footer */
+footer.site{background:#0f2a41;color:#c9dbe9;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.42rem;font-size:.88rem}
+footer a{color:#c9dbe9}
+footer a:hover{color:#ffd9a8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9fb8cb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.4rem}
+  .cols{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(18,58,94,.12);display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.15rem}
+  nav.mainnav a{padding:.6rem .7rem;font-size:.96rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .brand small{display:none}
+  .hero-actions .btn{flex:1 1 auto;text-align:center}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.4rem}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="brand" href="#top" aria-label="五一爆料网每日大赛 首页">
+      <span class="mark" aria-hidden="true">五一<br>爆料</span>
+      <span>五一爆料网每日大赛<small>WUYI DAILY ARENA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#arena">每日大赛</a></li>
+        <li><a href="#rank">爆料榜单</a></li>
+        <li><a href="#schedule">赛事日程</a></li>
+        <li><a href="#guide">参赛指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">● 每日 08:00 更新 · 五一爆料网每日大赛</span>
+        <h1>五一爆料网每日大赛：每日爆料榜单与热门参赛作品集结地</h1>
+        <p class="lead">五一爆料网每日大赛以“日更、可查、可核”为原则，汇总当日最受关注的爆料选题、参赛作品与投票动态。无论你是围观者、投稿人还是内容创作者，都能在这里看到一个清晰、透明、持续更新的每日大赛现场。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#arena">查看今日大赛作品</a>
+          <a class="btn btn-ghost" href="#guide">了解投稿规则</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="平台数据概览">
+        <div><b>128</b><span>今日在榜爆料选题</span></div>
+        <div><b>3,460</b><span>累计参赛投稿作品</span></div>
+        <div><b>26</b><span>已完结每日大赛场次</span></div>
+        <div><b>08:00</b><span>每日榜单更新时刻</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARENA / 作品筛选 -->
+  <section id="arena">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Daily Arena</span>
+        <h2>今日每日大赛作品与实时筛选</h2>
+        <p>五一爆料网每日大赛将当天的参赛爆料按类别归入榜单。你可以用关键词搜索或点击标签筛选，快速定位感兴趣的参赛作品。所有作品均在提交后经过基础事实核对与重复度检测，才进入展示池。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索作品标题、标签或作者，例如：城市、夜经济、社区" aria-label="搜索每日大赛作品">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="城市">城市观察</button>
+        <button class="chip" data-cat="生活">生活日常</button>
+        <button class="chip" data-cat="消费">消费权益</button>
+        <button class="chip" data-cat="职场">职场现场</button>
+        <button class="chip" data-cat="文娱">文娱现场</button>
+        <p class="filter-hint" id="filterHint">共 8 件参赛作品，点击卡片上的“赞”与“收藏”可即时记录你的态度。</p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="城市" data-title="旧城改造中的夜间摊位迁移记录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=70" alt="城市旧街区夜间摊位灯光与人群起伏的街头场景" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag hot">今日热门</span><span class="tag">城市观察</span></div>
+            <h3>旧城改造中的夜间摊位迁移记录</h3>
+            <p>连续七个夜晚跟踪一条老街的摊位去向，用时间轴还原商户与居民的沟通细节。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="128">👍 赞 <span>128</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <span class="meta">作者：夜巡笔记</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-title="会员制健身房的退费流程实测">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=70" alt="健身房器械区中会员正在咨询退费流程的实景画面" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag hot">高互动</span><span class="tag">消费权益</span></div>
+            <h3>会员制健身房的退费流程实测</h3>
+            <p>从提交申请到到账，完整记录卡点与话术，整理出一份可复用的维权步骤清单。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="96">👍 赞 <span>96</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <span class="meta">作者：清单侠</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="小区共享车棚改造前后三十天对比">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="小区内整齐停放的电动车与新建共享车棚的外观" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">生活日常</span></div>
+            <h3>小区共享车棚改造前后三十天对比</h3>
+            <p>记录施工扰民、收费争议与最终使用率变化，附居民投票截图，适合社区议题讨论。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="74">👍 赞 <span>74</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <span class="meta">作者：隔壁楼长</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场" data-title="连锁餐饮后厨排班表的真实工时">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="餐饮后厨工作台上排班表与忙碌的备餐场景" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">职场现场</span></div>
+            <h3>连锁餐饮后厨排班表的真实工时</h3>
+            <p>对照排班表与打卡记录，拆解加班如何被“换班”名义稀释，数据图表可读性强。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="63">👍 赞 <span>63</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <span class="meta">作者：后厨观察员</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文娱" data-title="小剧场票价波动与票务平台策略拆解">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="小剧场舞台灯光与观众席在演出前逐渐坐满" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">文娱现场</span><span class="tag hot">今日热门</span></div>
+            <h3>小剧场票价波动与票务平台策略拆解</h3>
+            <p>连续盯盘三十天，记录同一场次的价差曲线，并采访两位剧场运营人员作交叉验证。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="112">👍 赞 <span>112</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <span class="meta">作者：票根收集者</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="高架桥下闲置空间的二次利用方案">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="城市高架桥下空间被改造成运动与休闲场地的全景" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">城市观察</span></div>
+            <h3>高架桥下闲置空间的二次利用方案</h3>
+            <p>调研三个区的桥下空间，比较照明、噪音与安全设计，整理出五条可落地建议。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="58">👍 赞 <span>58</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <span class="meta">作者：空间补丁</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="外卖包装减塑实测：一周三百单样本">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=800&q=70" alt="桌上摆放的外卖餐盒与可降解包装材料的对比" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">生活日常</span></div>
+            <h3>外卖包装减塑实测：一周三百单样本</h3>
+            <p>以家庭为单位记录一周外卖包装材料占比，给出商家沟通模板与替代方案推荐。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="47">👍 赞 <span>47</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <span class="meta">作者：减塑小组</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-title="二手车交易平台验车报告差异对照">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=70" alt="二手车展厅内的车辆外观与验车记录单特写" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <div class="tagline"><span class="tag">消费权益</span></div>
+            <h3>二手车交易平台验车报告差异对照</h3>
+            <p>同一辆车在三家平台的三份报告放在一起对比，标出检测项目口径不一致之处。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="85">👍 赞 <span>85</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <span class="meta">作者：验车笔记</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANK -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Ranking</span>
+        <h2>五一爆料网每日大赛爆料榜单</h2>
+        <p>榜单依据当日作品互动量、信息完整度与核实难度综合计算，每小时刷新一次。排名靠前的作品会进入次日重点推荐位，并获得额外的曝光与置顶展示。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="rank-no top">1</span>
+          <div>
+            <h3>旧城改造中的夜间摊位迁移记录</h3>
+            <p>城市观察 · 作者：夜巡笔记 · 核实指数 A</p>
+          </div>
+          <span class="rank-score">9820</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no top">2</span>
+          <div>
+            <h3>小剧场票价波动与票务平台策略拆解</h3>
+            <p>文娱现场 · 作者：票根收集者 · 核实指数 A</p>
+          </div>
+          <span class="rank-score">9140</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no top">3</span>
+          <div>
+            <h3>会员制健身房的退费流程实测</h3>
+            <p>消费权益 · 作者：清单侠 · 核实指数 A-</p>
+          </div>
+          <span class="rank-score">8760</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">4</span>
+          <div>
+            <h3>二手车交易平台验车报告差异对照</h3>
+            <p>消费权益 · 作者：验车笔记 · 核实指数 B+</p>
+          </div>
+          <span class="rank-score">8215</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">5</span>
+          <div>
+            <h3>小区共享车棚改造前后三十天对比</h3>
+            <p>生活日常 · 作者：隔壁楼长 · 核实指数 B+</p>
+          </div>
+          <span class="rank-score">7930</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">6</span>
+          <div>
+            <h3>连锁餐饮后厨排班表的真实工时</h3>
+            <p>职场现场 · 作者：后厨观察员 · 核实指数 B</p>
+          </div>
+          <span class="rank-score">7688</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Schedule</span>
+        <h2>近期每日大赛场次与主题安排</h2>
+        <p>五一爆料网每日大赛每日设置一个主主题，周末增设特别场。下表为 2026 年 12 月的公开场次安排，投稿截止时间以平台公告栏为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">2026 年 12 月五一爆料网每日大赛场次表</caption>
+          <thead>
+            <tr>
+              <th scope="col">日期</th>
+              <th scope="col">场次主题</th>
+              <th scope="col">投稿截止</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12月3日</td>
+              <td>城市空间的再利用与改造记录</td>
+              <td>当日 22:00</td>
+              <td><span class="state live">进行中</span></td>
+            </tr>
+            <tr>
+              <td>12月4日</td>
+              <td>消费权益的实测与取证方法</td>
+              <td>次日 22:00</td>
+              <td><span class="state soon">即将开始</span></td>
+            </tr>
+            <tr>
+              <td>12月5日</td>
+              <td>职场现场的工时与排班观察</td>
+              <td>次日 22:00</td>
+              <td><span class="state soon">即将开始</span></td>
+            </tr>
+            <tr>
+              <td>12月6日</td>
+              <td>周末特别场：社区议题公开征集</td>
+              <td>次日 23:30</td>
+              <td><span class="state soon">即将开始</span></td>
+            </tr>
+            <tr>
+              <td>12月7日</td>
+              <td>文娱现场的票价与场次观察</td>
+              <td>次日 22:00</td>
+              <td><span class="state soon">即将开始</span></td>
+            </tr>
+            <tr>
+              <td>12月8日</td>
+              <td>生活日常里的包装与减塑样本</td>
+              <td>次日 22:00</td>
+              <td><span class="state soon">即将开始</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2>参赛指南：如何让你的爆料通过每日大赛审核</h2>
+        <p>五一爆料网每日大赛鼓励“有细节、有出处、有对照”的内容。以下流程与要点来自平台过去三个季度的审核统计，阅读后能显著提高作品的通过率与上榜概率。</p>
+      </div>
+      <div class="cols">
+        <div class="panel">
+          <h3>四步完成投稿</h3>
+          <ul>
+            <li><strong>选题对齐：</strong>先看当日主题，明确你的素材是否落在主题范围内，偏离主题的作品会进入备用池，不参与当日排名。</li>
+            <li><strong>素材整理：</strong>建议至少提供时间、地点、人物三类要素，配合原始记录如截图、影像或说明文档，避免只有结论没有过程。</li>
+            <li><strong>提交提交：</strong>在页面右下角点击“我要投稿”，填写标题、类别与正文，系统会在十分钟内返回重复度检测结果。</li>
+            <li><strong>跟进反馈：</strong>审核结果通过站内通知送达，展示池中的作品可继续补充证据，补充后榜单将重新计算。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>提高通过率的三个细节</h3>
+          <ul>
+            <li>把结论放在最后。先摆事实，再写判断，审核人员更容易确认内容的可核实部分。</li>
+            <li>给数据标注口径。样本量、时间跨度与采集方式写清楚，会让作品的可信度大幅提升。</li>
+            <li>避免使用未核实的人名与机构全称。如需指涉，改用客观描述，降低不必要的争议风险。</li>
+          </ul>
+          <div class="hero-actions" style="margin-top:1rem">
+            <button class="btn btn-primary btn-sm" id="openSubmit">我要投稿</button>
+            <button class="btn btn-line btn-sm" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / 内容补充 -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Inside</span>
+        <h2>关于五一爆料网每日大赛的运转方式</h2>
+        <p>很多人第一次接触五一爆料网每日大赛，会把它理解成单纯的排行榜。实际上，它是一套“征集—核对—展示—复核”的慢流程，只是把每天的节奏压缩到了 24 小时以内。</p>
+      </div>
+      <div class="cols">
+        <div>
+          <p>每天上午八点，平台会公布当日主题并开放投稿入口。接下来的一整天，投稿内容按类别进入对应的候选题库，系统先做重复度与格式检测，再由编辑团队对核心事实做交叉核对。傍晚时分，当日的展示池基本定型，榜单数据开始滚动计算。深夜的封榜结果，会成为次日推荐位的排序依据。</p>
+          <p>这套机制的意义在于，它让“爆料”不再只是情绪表达，而有了可追溯的痕迹。五一爆料网每日大赛对每一条上榜作品都保留原始提交版本，当后续出现新证据时，可以清楚地看到内容是怎样被补充与修正的。对观众而言，这比一次性的热闹更有参考价值；对投稿人而言，这也是作品被长期检索和引用的基础。</p>
+          <p>我们也注意到，社区议题、消费维权与职场观察三类内容在过去半年里增长最快。它们共同的特点是：与普通人的日常距离很近，验证成本又不算高。五一爆料网每日大赛因此在场次安排上向这三类适度倾斜，并在周末增设公开征集场，把选题权部分交还给参与者。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70" alt="编辑台前的屏幕与纸张，呈现每日爆料内容核对与整理的工作场景" loading="lazy" width="900" height="600">
+          <figcaption>每日大赛的核对环节：从原始提交到展示内容，通常需要三到四轮交叉确认。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>五一爆料网每日大赛常见问题</h2>
+        <p>以下问题整理自平台留言与投稿咨询中出现频率最高的条目，若仍有疑问可通过页面底部的联系方式反馈。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>投稿后多久能看到自己的作品？</summary>
+          <p>正常情况下，通过基础检测的作品会在两小时内进入展示池；需要人工核实的作品通常在当日 20:00 前给出结果。若遇到当日投稿量集中，可能顺延至次日早间公布。</p>
+        </details>
+        <details>
+          <summary>同一作品可以参加多场每日大赛吗？</summary>
+          <p>不建议。平台对内容重复度设有阈值，重复提交会降低推荐权重。如果你的素材有新增证据，更推荐在原作品上补充说明，让排名基于完整版本重新计算。</p>
+        </details>
+        <details>
+          <summary>榜单上的数字是怎么计算的？</summary>
+          <p>综合分由互动量、信息完整度、核实难度与时效性四项加权得出。其中核实难度得分较高但缺少关键材料的作品，会被适度降权，以避免“越模糊越高分”的情况。</p>
+        </details>
+        <details>
+          <summary>被质疑的内容会怎么处理？</summary>
+          <p>平台会先向投稿人发起补充说明请求，并暂缓该作品的排名计算。若在约定时间内未获得有效回应，作品会移出展示池并保留处理记录，处理过程在页面公告栏公示。</p>
+        </details>
+        <details>
+          <summary>如何保证参与者的个人信息安全？</summary>
+          <p>投稿时填写的联系方式仅用于结果通知，不对外展示。展示内容中的个人可识别信息会在审核环节进行遮挡处理，作者署名也可自行选择化名。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>五一爆料网每日大赛</h4>
+        <p style="font-size:.88rem;color:#a9c1d4;margin:0">每日爆料选题、参赛作品与榜单动态的聚合平台，坚持可核实、可追溯、可持续更新的内容原则。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#arena">今日参赛作品</a></li>
+          <li><a href="#rank">爆料榜单</a></li>
+          <li><a href="#schedule">赛事日程</a></li>
+          <li><a href="#guide">参赛指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#arena">城市观察</a></li>
+          <li><a href="#arena">生活日常</a></li>
+          <li><a href="#arena">消费权益</a></li>
+          <li><a href="#arena">职场现场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与与反馈</h4>
+        <ul>
+          <li><a href="#guide">投稿入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 五一爆料网每日大赛 · 内容每日 08:00 更新</span>
+      <span>本页内容由平台与参赛作者共同整理</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">投稿到五一爆料网每日大赛</h3>
+    <p>填写选题信息后提交，系统将进行重复度检测，审核结果会通过站内通知送达。</p>
+    <form id="submitForm">
+      <label for="sTitle">作品标题</label>
+      <input id="sTitle" type="text" placeholder="例如：某街区夜间摊位的去向记录" required>
+      <label for="sCat">所属类别</label>
+      <select id="sCat">
+        <option>城市观察</option>
+        <option>生活日常</option>
+        <option>消费权益</option>
+        <option>职场现场</option>
+        <option>文娱现场</option>
+      </select>
+      <label for="sDesc">内容摘要</label>
+      <textarea id="sDesc" rows="4" placeholder="简要说明素材来源、时间跨度与核心信息" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-line btn-sm" id="closeModal">取消</button>
+        <button type="submit" class="btn btn-primary btn-sm">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainnav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint = document.getElementById('filterHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = card.getAttribute('data-title').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentCat === 'all') || (cat === currentCat);
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    hint.textContent = '共 ' + shown + ' 件参赛作品符合当前条件' + (kw ? '，关键词：' + searchInput.value.trim() : '') + '。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏
+  document.querySelectorAll('#cardGrid .act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+    });
+  });
+  document.querySelectorAll('#cardGrid .act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 投稿弹窗
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeModal');
+  var form = document.getElementById('submitForm');
+  function openModal(){ modal.classList.add('open'); document.getElementById('sTitle').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var title = document.getElementById('sTitle').value.trim();
+    closeModal();
+    form.reset();
+    showToast('投稿已提交：' + (title || '未命名作品') + '，审核结果将在站内通知');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
